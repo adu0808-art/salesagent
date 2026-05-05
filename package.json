@@ -1,0 +1,20 @@
+{
+  "name": "sales-agent",
+  "version": "1.0.0",
+  "description": "소프트웨어 영업 지원 시스템 (Sales Enablement Platform)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "init-db": "node db/init.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "express": "^4.21.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}
